@@ -1,5 +1,12 @@
 # Jurnal de modificări — Tarot
 
+## 2.1.4 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” + nivel de dovezi 0 (tradiție / valoare culturală, ca în catalogul hubului), în 8 limbi, înaintea casetei existente. Precizează că nu există dovezi că tarotul prezice, diagnostichează sau vindecă; efectul Barnum (Forer, 1949); valoare istorică, artistică, de reflecție; fără imagini de cărți.
+- Test nou `tests/antet.test.mjs` (8 limbi). Nicio imagine adăugată (nu s-au introdus imagini; s-ar admite doar public-domain verificate).
+
+Nu implementat / de reținut: traducerile noi în fr/it/es/pt/de/hu sunt asistate de AI, neverificate nativ.
+
 ## 2.1.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
