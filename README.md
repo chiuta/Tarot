@@ -78,7 +78,7 @@ Download `index.html` and open it in the browser; it works without internet.
 
 ## License
 
-MIT — see the LICENSE file.
+Apache-2.0 — see the LICENSE file.
 
 ## Author
 
@@ -86,4 +86,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Summary
 
-A single-file, offline course in Romanian on tarot as a cultural and symbolic tradition: history, the 78-card structure, four course levels, deck comparison, glossary, journal and a 10-question quiz, plus a random draw tool (Fisher–Yates with `crypto.getRandomValues`). No storage, no external requests, no telemetry. Tarot is presented as tradition and entertainment, with no scientific evidence of predictive power; it is not a substitute for medical, legal or financial advice. License: MIT (see the LICENSE file).
+A single-file, offline course in Romanian on tarot as a cultural and symbolic tradition: history, the 78-card structure, four course levels, deck comparison, glossary, journal and a 10-question quiz, plus a random draw tool (Fisher–Yates with `crypto.getRandomValues`). No storage, no external requests, no telemetry. Tarot is presented as tradition and entertainment, with no scientific evidence of predictive power; it is not a substitute for medical, legal or financial advice. License: Apache-2.0 (see the LICENSE file).

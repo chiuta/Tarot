@@ -82,7 +82,7 @@ Descarcă `index.html` și deschide-l în browser; funcționează fără interne
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 ## Autor
 
@@ -90,4 +90,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Un curs offline într-un singur fișier, în limba română, despre tarot ca tradiție culturală și simbolică: istorie, structura de 78 de cărți, patru niveluri de curs, comparație de pachete, glosar, jurnal și un test de 10 întrebări, plus un instrument de extragere aleatorie (Fisher–Yates cu `crypto.getRandomValues`). Fără stocare, fără cereri externe, fără telemetrie. Tarotul este prezentat ca tradiție și divertisment, fără dovezi științifice ale puterii predictive; nu înlocuiește sfatul medical, juridic sau financiar. Licență: MIT (vezi fișierul LICENSE).
+Un curs offline într-un singur fișier, în limba română, despre tarot ca tradiție culturală și simbolică: istorie, structura de 78 de cărți, patru niveluri de curs, comparație de pachete, glosar, jurnal și un test de 10 întrebări, plus un instrument de extragere aleatorie (Fisher–Yates cu `crypto.getRandomValues`). Fără stocare, fără cereri externe, fără telemetrie. Tarotul este prezentat ca tradiție și divertisment, fără dovezi științifice ale puterii predictive; nu înlocuiește sfatul medical, juridic sau financiar. Licență: Apache-2.0 (vezi fișierul LICENSE).

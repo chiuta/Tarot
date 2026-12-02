@@ -74,7 +74,7 @@ Scarica `index.html` e aprilo nel browser; funziona senza internet.
 
 ## Licenza
 
-MIT — vedi il file LICENSE.
+Apache-2.0 — vedi il file LICENSE.
 
 ## Autore
 
@@ -82,4 +82,4 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 
 ## Riepilogo
 
-Un corso in un unico file, offline, in rumeno, sui tarocchi come tradizione culturale e simbolica: storia, struttura delle 78 carte, quattro livelli di corso, confronto tra mazzi, glossario, diario e quiz di 10 domande, più uno strumento di estrazione casuale (Fisher–Yates con `crypto.getRandomValues`). Nessuna archiviazione, nessuna richiesta esterna, nessuna telemetria. I tarocchi sono presentati come tradizione e intrattenimento, senza prove scientifiche di capacità predittiva; non sostituiscono un parere medico, legale o finanziario. Licenza: MIT (vedi il file LICENSE).
+Un corso in un unico file, offline, in rumeno, sui tarocchi come tradizione culturale e simbolica: storia, struttura delle 78 carte, quattro livelli di corso, confronto tra mazzi, glossario, diario e quiz di 10 domande, più uno strumento di estrazione casuale (Fisher–Yates con `crypto.getRandomValues`). Nessuna archiviazione, nessuna richiesta esterna, nessuna telemetria. I tarocchi sono presentati come tradizione e intrattenimento, senza prove scientifiche di capacità predittiva; non sostituiscono un parere medico, legale o finanziario. Licenza: Apache-2.0 (vedi il file LICENSE).

@@ -74,7 +74,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben; internet nél
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Szerző
 
@@ -82,4 +82,4 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-Egyetlen fájlból álló, offline, román nyelvű tanfolyam a tarotról mint kulturális és szimbolikus hagyományról: történet, a 78 lap felépítése, négy tanfolyami szint, paklik összehasonlítása, szószedet, napló és 10 kérdéses kvíz, valamint véletlenszerű húzóeszköz (Fisher–Yates `crypto.getRandomValues`-szal). Nincs tárolás, nincsenek külső kérések, nincs telemetria. A tarot hagyományként és szórakozásként jelenik meg, jósló erejére nincs tudományos bizonyíték; nem helyettesíti az orvosi, jogi vagy pénzügyi tanácsadást. Licenc: MIT (lásd a LICENSE fájlt).
+Egyetlen fájlból álló, offline, román nyelvű tanfolyam a tarotról mint kulturális és szimbolikus hagyományról: történet, a 78 lap felépítése, négy tanfolyami szint, paklik összehasonlítása, szószedet, napló és 10 kérdéses kvíz, valamint véletlenszerű húzóeszköz (Fisher–Yates `crypto.getRandomValues`-szal). Nincs tárolás, nincsenek külső kérések, nincs telemetria. A tarot hagyományként és szórakozásként jelenik meg, jósló erejére nincs tudományos bizonyíték; nem helyettesíti az orvosi, jogi vagy pénzügyi tanácsadást. Licenc: Apache-2.0 (lásd a LICENSE fájlt).

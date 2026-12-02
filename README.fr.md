@@ -74,7 +74,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur ; il fonctionne sans 
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Auteur
 
@@ -82,4 +82,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Un cours monofichier, hors ligne, en roumain, sur le tarot comme tradition culturelle et symbolique : histoire, structure des 78 cartes, quatre niveaux de cours, comparaison des jeux, glossaire, journal et quiz de 10 questions, ainsi qu'un outil de tirage aléatoire (Fisher–Yates avec `crypto.getRandomValues`). Aucun stockage, aucune requête externe, aucune télémétrie. Le tarot est présenté comme tradition et divertissement, sans preuve scientifique d'un pouvoir prédictif ; il ne remplace pas un avis médical, juridique ou financier. Licence : MIT (voir le fichier LICENSE).
+Un cours monofichier, hors ligne, en roumain, sur le tarot comme tradition culturelle et symbolique : histoire, structure des 78 cartes, quatre niveaux de cours, comparaison des jeux, glossaire, journal et quiz de 10 questions, ainsi qu'un outil de tirage aléatoire (Fisher–Yates avec `crypto.getRandomValues`). Aucun stockage, aucune requête externe, aucune télémétrie. Le tarot est présenté comme tradition et divertissement, sans preuve scientifique d'un pouvoir prédictif ; il ne remplace pas un avis médical, juridique ou financier. Licence : Apache-2.0 (voir le fichier LICENSE).
