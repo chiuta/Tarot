@@ -4,7 +4,7 @@
   "name": "Tarot — curs interactiv",
   "version": "2.1.4",
   "updated": "2026-11-30",
-  "description": "Curs interactiv despre tarot: istoric, structura pachetului de 78 de cărți, patru niveluri de curs, exerciții practice, diagrama Călătoriei Nebunului, anexă comparativă pe tradiții (Marsilia, Rider-Waite-Smith, Thoth), glosar, jurnal și autoevaluare. Aplicație offline, fără frontiere.",
+  "description": "Curs interactiv despre tarot: istoric, structura pachetului de 78 de cărți, patru niveluri de curs, exerciții practice, glosar, jurnal și autoevaluare.",
   "egress": [],
   "permissions": [
     "navigator.share",
@@ -17,8 +17,8 @@
   "storageKeys": [
     "tarot.istoric"
   ],
-  "sizeBytes": 804369,
-  "sha256": "de29a0e326f44572b9d2a15ab7d8a8ec345ce7df43009644f0b992acb7ef456a",
+  "sizeBytes": 805283,
+  "sha256": "0debffbbd033b63f2a676a22a90df478a73260184282c5ae67e8a0083c22cdb3",
   "csp": {
     "present": true,
     "directives": {
@@ -75,7 +75,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
