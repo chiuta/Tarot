@@ -17,8 +17,8 @@
   "storageKeys": [
     "tarot.istoric"
   ],
-  "sizeBytes": 805283,
-  "sha256": "0debffbbd033b63f2a676a22a90df478a73260184282c5ae67e8a0083c22cdb3",
+  "sizeBytes": 834874,
+  "sha256": "2e6dd988b7b372f8d82041575b32e6b1fcfdb8e94660103b831fbe85bf972b50",
   "csp": {
     "present": true,
     "directives": {
@@ -67,6 +67,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -86,6 +87,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -93,5 +95,16 @@
       "history"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 69,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
