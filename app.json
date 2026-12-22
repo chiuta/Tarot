@@ -17,8 +17,8 @@
   "storageKeys": [
     "tarot.istoric"
   ],
-  "sizeBytes": 838927,
-  "sha256": "a6334881ec9e8669e97f61b25040c2a3f25ea14a05d99b0603e7c1a69bcd426f",
+  "sizeBytes": 840248,
+  "sha256": "a19e13b94dcefae82480c0b3124bb39b995e6716d2678ee10c68899b7437a756",
   "csp": {
     "present": true,
     "directives": {
